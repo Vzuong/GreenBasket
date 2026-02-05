@@ -1,0 +1,13 @@
+# Node
+node_modules/
+server/node_modules/
+
+# Env
+.env
+
+# Build
+dist/
+build/
+
+# Logs
+npm-debug.log*
